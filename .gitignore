@@ -6,3 +6,7 @@ __pycache__
 /twitter_credentials.json
 *.swp
 *egg-info
+/config.cfg
+geckodriver.log
+.idea/
+/venv/
